@@ -1,0 +1,123 @@
+/* UrbanLook Dark Mode CSS Overrides */
+
+/* Trigger dark mode by adding class 'dark' to body */
+body.dark {
+    --primary-color: #F9FAFB;
+    --primary-hover: #E5E7EB;
+    --bg-color: #0B0F19;
+    --card-bg: #111827;
+    --text-color: #F3F4F6;
+    --text-muted: #9CA3AF;
+    --text-light: #4B5563;
+    --border-color: #1F2937;
+    
+    --shadow-sm: 0 1px 3px rgba(0,0,0,0.5), 0 1px 2px rgba(0,0,0,0.3);
+    --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.5), 0 2px 4px -1px rgba(0,0,0,0.3);
+    --shadow-lg: 0 10px 15px -3px rgba(0,0,0,0.6), 0 4px 6px -2px rgba(0,0,0,0.4);
+    --shadow-xl: 0 20px 25px -5px rgba(0,0,0,0.7), 0 10px 10px -5px rgba(0,0,0,0.5);
+}
+
+/* Specific elements dark adjustments */
+body.dark .main-header {
+    background-color: rgba(17, 24, 39, 0.9);
+}
+
+body.dark .slider-arrow {
+    background-color: var(--card-bg);
+}
+
+body.dark .slide::after {
+    background: linear-gradient(90deg, rgba(17,24,39,0.95) 0%, rgba(17,24,39,0.75) 50%, rgba(17,24,39,0.2) 100%);
+}
+
+body.dark .slide-title {
+    color: #ffffff;
+}
+
+body.dark .circle-image-wrapper {
+    background-color: var(--card-bg);
+}
+
+body.dark .product-card-wishlist-btn {
+    background-color: var(--card-bg);
+}
+
+body.dark .product-card-actions-overlay {
+    background: linear-gradient(180deg, rgba(17,24,39,0) 0%, rgba(17,24,39,0.95) 40%);
+}
+
+body.dark .compare-table th:first-child, 
+body.dark .compare-table td:first-child {
+    background-color: #1e293b;
+}
+
+body.dark .qty-btn {
+    background-color: #1f2937;
+}
+body.dark .qty-btn:hover {
+    background-color: #374151;
+}
+
+/* Adjust forms for dark background */
+body.dark input, 
+body.dark select, 
+body.dark textarea {
+    background-color: #1e293b;
+}
+body.dark input:focus, 
+body.dark select:focus {
+    background-color: #0f172a;
+}
+
+/* Header utilities adjust */
+body.dark .utility-btn:hover {
+    background-color: #1f2937;
+}
+
+/* Icons toggle display */
+body.dark .moon-icon {
+    display: none;
+}
+body:not(.dark) .sun-icon {
+    display: none;
+}
+
+/* Dark mode category text */
+body.dark .nav-dropdown-content {
+    background-color: var(--card-bg);
+}
+body.dark .nav-dropdown-content a {
+    color: var(--text-color);
+}
+body.dark .nav-dropdown-content a:hover {
+    background-color: #1f2937;
+}
+
+/* Suggestions box */
+body.dark .search-suggestions-dropdown {
+    background-color: var(--card-bg);
+}
+body.dark .suggestion-item:hover {
+    background-color: #1f2937;
+}
+body.dark .suggestion-group-title {
+    background-color: #1f2937;
+}
+
+/* Sidebar footer */
+body.dark .cart-sidebar-footer {
+    background-color: #1e293b;
+}
+
+/* Quick comparisons tray */
+body.dark .compare-tray {
+    border-top: 1px solid var(--border-color);
+}
+
+/* Scrollbar adjustment */
+body.dark ::-webkit-scrollbar-thumb {
+    background: #374151;
+}
+body.dark ::-webkit-scrollbar-thumb:hover {
+    background: #4b5563;
+}
